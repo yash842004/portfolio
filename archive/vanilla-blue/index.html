@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yash Bhimani | Software Engineer · Java Backend &amp; Full-Stack</title>
+  <meta name="description" content="Yash Bhimani is a software engineer building Java 17 and Spring Boot backends, REST APIs and secure service integrations for enterprise CKYC and banking workflows.">
+  <meta name="author" content="Yash Bhimani">
+  <meta name="theme-color" content="#090D18">
+  <meta name="color-scheme" content="dark">
+
+  <!-- CONFIG: replace TODO-your-domain.com with your deployed domain (also in sitemap.xml and robots.txt) -->
+  <link rel="canonical" href="https://TODO-your-domain.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yash Bhimani">
+  <meta property="og:title" content="Yash Bhimani | Software Engineer">
+  <meta property="og:description" content="Engineering reliable systems. Building meaningful products. Java 17 · Spring Boot · REST APIs · Azure.">
+  <meta property="og:url" content="https://TODO-your-domain.com/">
+  <meta property="og:image" content="https://TODO-your-domain.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Yash Bhimani, Software Engineer: Engineering reliable systems.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Yash Bhimani | Software Engineer">
+  <meta name="twitter:description" content="Engineering reliable systems. Building meaningful products.">
+  <meta name="twitter:image" content="https://TODO-your-domain.com/assets/og-image.png">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <script src="js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Yash Bhimani",
+    "jobTitle": "Associate Software Engineer",
+    "worksFor": { "@type": "Organization", "name": "TrackWizz" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Marwadi University" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Morbi", "addressRegion": "Gujarat", "addressCountry": "IN" },
+    "email": "mailto:yashbhimani842004@gmail.com",
+    "url": "https://TODO-your-domain.com/",
+    "sameAs": ["https://www.linkedin.com/in/yashbhimani-2bb9aa250", "https://github.com/yash842004"],
+    "knowsAbout": ["Java", "Spring Boot", "REST APIs", "SQL", "Microsoft Azure", "Kubernetes"]
+  }
+  </script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7M12 19V5"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.48 12.89 17 22l-5-3-5 3 1.52-9.11"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6M12 19h8"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4M10 13H8M16 17H8M16 13h-2"/></symbol>
+  </svg>
+
+  <div class="loader" aria-hidden="true"><span class="loader-mark">YB<span class="loader-bar"></span></span></div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="logo" aria-label="Yash Bhimani, home">
+        <span class="logo-mark" aria-hidden="true">YB</span>
+        <span class="logo-name">Yash Bhimani</span>
+      </a>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#expertise">Expertise</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="nav-indicator" aria-hidden="true"></li>
+        </ul>
+        <a href="assets/resume.pdf" class="btn btn-outline btn-sm nav-resume" download="Yash_Bhimani_Resume.pdf">
+          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Resume
+        </a>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="burger" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid-bg"></div>
+        <div class="hero-light hero-light-a"></div>
+        <div class="hero-light hero-light-b"></div>
+      </div>
+
+      <div class="hero-floaters" aria-hidden="true">
+        <span class="floater f1">@RestController</span>
+        <span class="floater f2">HTTP/1.1 200 OK</span>
+        <span class="floater f3">@Transactional</span>
+        <span class="floater f4">TLS · mTLS</span>
+        <span class="floater f5">$ kubectl logs</span>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <!-- CONFIG: availability. Change the text, or delete this <p> to hide it. -->
+          <p class="availability hero-anim" style="--d:0">
+            <span class="pulse" aria-hidden="true"></span> Open to backend &amp; full-stack opportunities
+          </p>
+
+          <p class="hero-label mono hero-anim" style="--d:1">Software Engineer <span aria-hidden="true">|</span> Backend &amp; Full-Stack Development</p>
+
+          <h1 id="hero-title" class="hero-title">
+            <span class="line"><span class="word" style="--d:2">Engineering</span> <span class="word" style="--d:3">reliable</span> <span class="word" style="--d:4">systems.</span></span>
+            <span class="line line-muted"><span class="word" style="--d:5">Building</span> <span class="word" style="--d:6">meaningful</span> <span class="word grad" style="--d:7">products.</span></span>
+          </h1>
+
+          <p class="hero-desc hero-anim" style="--d:8">I build robust backend systems, scalable applications, and seamless integrations using modern engineering practices and technologies.</p>
+
+          <div class="hero-actions hero-anim" style="--d:9">
+            <a href="#projects" class="btn btn-primary">View My Work <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+            <a href="assets/resume.pdf" class="btn btn-outline" download="Yash_Bhimani_Resume.pdf"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download Resume</a>
+          </div>
+
+          <ul class="hero-social hero-anim" style="--d:10" aria-label="Profiles">
+            <li><a href="https://github.com/yash842004" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub<span class="sr-only"> (opens in new tab)</span></a></li>
+            <li><a href="https://www.linkedin.com/in/yashbhimani-2bb9aa250" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn<span class="sr-only"> (opens in new tab)</span></a></li>
+          </ul>
+        </div>
+
+        <!-- Abstract architecture visual (illustrative, not a screenshot of a real system) -->
+        <figure class="hero-arch hero-anim" style="--d:6" aria-hidden="true">
+          <div class="arch-window">
+            <div class="arch-bar"><span></span><span></span><span></span><em class="mono">request-flow.svg</em></div>
+            <svg class="arch-svg" viewBox="0 0 440 380" role="presentation">
+              <defs>
+                <linearGradient id="g-line" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#3978FF" stop-opacity=".9"/>
+                  <stop offset="1" stop-color="#9565FF" stop-opacity=".6"/>
+                </linearGradient>
+              </defs>
+              <g class="arch-edges" fill="none" stroke="url(#g-line)" stroke-width="1.5">
+                <path id="e1" d="M100 72 C100 110 220 96 220 130"/>
+                <path id="e2" d="M340 72 C340 110 220 96 220 130"/>
+                <path id="e3" d="M220 176 L220 222"/>
+                <path id="e4" d="M220 268 C220 300 80 290 80 320"/>
+                <path id="e5" d="M220 268 L220 320"/>
+                <path id="e6" d="M220 268 C220 300 360 290 360 320"/>
+              </g>
+              <g class="arch-packets">
+                <circle r="3" fill="#3978FF"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#e1"/></animateMotion></circle>
+                <circle r="3" fill="#9565FF"><animateMotion dur="3.2s" begin=".8s" repeatCount="indefinite"><mpath href="#e2"/></animateMotion></circle>
+                <circle r="3" fill="#3978FF"><animateMotion dur="1.6s" begin=".3s" repeatCount="indefinite"><mpath href="#e3"/></animateMotion></circle>
+                <circle r="3" fill="#36CFA0"><animateMotion dur="2.4s" begin="1s" repeatCount="indefinite"><mpath href="#e4"/></animateMotion></circle>
+                <circle r="3" fill="#3978FF"><animateMotion dur="2s" begin=".5s" repeatCount="indefinite"><mpath href="#e5"/></animateMotion></circle>
+                <circle r="3" fill="#9565FF"><animateMotion dur="2.8s" begin="1.4s" repeatCount="indefinite"><mpath href="#e6"/></animateMotion></circle>
+              </g>
+              <g class="arch-nodes" font-family="JetBrains Mono, monospace">
+                <g><rect x="30" y="28" width="140" height="44" rx="8"/><text x="100" y="47">client</text><text class="sub" x="100" y="62">Angular · REST</text></g>
+                <g><rect x="270" y="28" width="140" height="44" rx="8"/><text x="340" y="47">auth</text><text class="sub" x="340" y="62">token · mTLS</text></g>
+                <g class="hl"><rect x="140" y="130" width="160" height="46" rx="8"/><text x="220" y="150">REST API</text><text class="sub" x="220" y="165">Spring Boot · Java 17</text></g>
+                <g><rect x="140" y="222" width="160" height="46" rx="8"/><text x="220" y="242">service layer</text><text class="sub" x="220" y="257">JPA · validation</text></g>
+                <g><rect x="20" y="320" width="120" height="44" rx="8"/><text x="80" y="339">database</text><text class="sub" x="80" y="354">SQL</text></g>
+                <g><rect x="160" y="320" width="120" height="44" rx="8"/><text x="220" y="339">cache</text><text class="sub" x="220" y="354">Redis</text></g>
+                <g><rect x="300" y="320" width="120" height="44" rx="8"/><text x="360" y="339">storage</text><text class="sub" x="360" y="354">Azure Blob</text></g>
+              </g>
+            </svg>
+          </div>
+        </figure>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About"><span></span></a>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="kicker mono reveal">01 / About</p>
+          <h2 id="about-title" class="section-title reveal">Backend engineer with a bias for <span class="grad">correctness</span>.</h2>
+          <div class="prose">
+            <p class="lead reveal">I'm Yash Bhimani, an Associate Software Engineer at TrackWizz focused on Java backend development. I work with Java 17, Spring Boot, REST APIs and SQL on enterprise CKYC and banking workflows, including Aadhaar Fetch, CKYC 2.0 and external service integrations.</p>
+            <p class="reveal"><strong>How I think about software.</strong> Banking systems reward predictability over cleverness. I aim for clear boundaries between layers, explicit error handling, configuration over hard-coding, and tests that describe intent, so a change in one place doesn't surprise anyone in another.</p>
+            <p class="reveal"><strong>How I solve problems.</strong> I start from evidence: logs, requests, certificates and data. A lot of my day-to-day work is tracing token lifecycles, TLS/mTLS handshakes and multi-pod behaviour in Kubernetes until the root cause is clear, then fixing it where it starts.</p>
+          </div>
+        </div>
+
+        <!-- CONFIG: stats. Use real numbers only. data-count animates; data-exp-since is computed from the start month. -->
+        <ul class="stats" aria-label="At a glance">
+          <li class="stat reveal" style="--i:0">
+            <span class="stat-num" data-exp-since="2026-06">6+ mo</span>
+            <span class="stat-label">Professional experience<br><span class="muted">since Jun 2026</span></span>
+          </li>
+          <li class="stat reveal" style="--i:1">
+            <span class="stat-num" data-count="40" data-suffix="%">40%</span>
+            <span class="stat-label">Less manual intervention<br><span class="muted">in data-extraction workflows</span></span>
+          </li>
+          <li class="stat reveal" style="--i:2">
+            <span class="stat-num" data-tech-count>38</span>
+            <span class="stat-label">Technologies &amp; tools<br><span class="muted">listed in Expertise</span></span>
+          </li>
+          <li class="stat reveal" style="--i:3">
+            <span class="stat-num" data-count="2">2</span>
+            <span class="stat-label">Featured projects<br><span class="muted">case studies below</span></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker mono reveal">02 / Experience</p>
+          <h2 id="experience-title" class="section-title reveal">Where I work</h2>
+        </header>
+
+        <!-- CONFIG: copy an <li class="tl-item"> per role, newest first -->
+        <ol class="timeline">
+          <li class="timeline-track" aria-hidden="true"><span class="timeline-progress"></span></li>
+
+          <li class="tl-item reveal">
+            <div class="tl-meta">
+              <span class="tl-dot" aria-hidden="true"></span>
+              <p class="tl-period mono"><time datetime="2026-06">Jun 2026</time> – Present</p>
+              <span class="badge badge-success">Current</span>
+            </div>
+
+            <article class="tl-card">
+              <header class="tl-head">
+                <h3 class="tl-role">Associate Software Engineer</h3>
+                <p class="tl-company">TrackWizz</p>
+              </header>
+              <p class="tl-summary">Working on enterprise software systems, backend services, API integrations, banking workflows and cloud-related operations.</p>
+
+              <div class="tl-cols">
+                <div>
+                  <h4 class="tl-sub mono">Responsibilities</h4>
+                  <ul class="list">
+                    <li>Develop and maintain Java 17 and Spring Boot backend features and REST APIs for enterprise CKYC and banking workflows.</li>
+                    <li>Implement and troubleshoot CKYC processes: Aadhaar Fetch, CKYC 2.0 API submissions, customer processing and related-person workflows.</li>
+                    <li>Integrate external banking services (authentication, Aadhaar Fetch) using configurable endpoints and token-based authentication.</li>
+                    <li>Work with SQL, JPA entities, document configurations and workflow data.</li>
+                    <li>Use Azure Blob Storage and Managed Identity for secure, tenant-specific storage access.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="tl-sub mono">Key contributions</h4>
+                  <ul class="list list-accent">
+                    <li>Improved data-extraction workflows for reliability and speed, <strong>reducing manual intervention by 40%</strong>.</li>
+                    <li>Created web-scraping scripts that collect data from static and dynamic websites into a structured database.</li>
+                    <li>Diagnosed external connectivity and certificate issues involving CERSAI, SFTP, SSL/TLS and mTLS.</li>
+                    <li>Investigated token lifecycle, expiry, refresh logic, caching and concurrency issues in service integrations.</li>
+                    <li>Performed root cause analysis in Kubernetes/AKS with kubectl and pod logs for tenant-isolation, cache and multi-pod behaviour.</li>
+                    <li>Developed and debugged automated tests with JUnit, Mockito and H2.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <ul class="tags" aria-label="Technologies">
+                <li>Java 17</li><li>Spring Boot</li><li>REST APIs</li><li>JPA</li><li>SQL</li><li>JUnit</li><li>Mockito</li><li>H2</li><li>Azure Blob</li><li>Managed Identity</li><li>Kubernetes/AKS</li><li>SFTP</li><li>mTLS</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker mono reveal">03 / Projects</p>
+          <h2 id="projects-title" class="section-title reveal">Selected work</h2>
+          <p class="section-intro reveal">Two projects, presented as engineering case studies: what each one solves, how it's built and what it does.</p>
+        </header>
+
+        <!-- CONFIG: each project is one <article class="case">. Set --c (accent) for its visual identity.
+             Links: add a .case-links block only when a real URL exists (template inside the first case). -->
+        <div class="cases">
+
+          <article class="case reveal" style="--c:#3978FF; --c-soft:rgba(57,120,255,.14)" aria-labelledby="p1-title">
+            <div class="case-visual">
+              <span class="case-num mono" aria-hidden="true">01</span>
+              <p class="case-visual-label mono">Architecture overview</p>
+              <ol class="arch" aria-label="Banking Application architecture">
+                <li class="arch-node"><span class="mono">REST client</span><small>Postman</small></li>
+                <li class="arch-node arch-hl"><span class="mono">REST API</span><small>Spring Boot</small></li>
+                <li class="arch-node"><span class="mono">Banking services</span><small>transfers · loans · FDs</small></li>
+                <li class="arch-node"><span class="mono">MySQL</span><small>accounts · transactions</small></li>
+              </ol>
+              <p class="arch-side mono"><span aria-hidden="true">↳</span> email notifications</p>
+            </div>
+
+            <div class="case-body">
+              <p class="case-type mono">Backend · REST APIs</p>
+              <h3 id="p1-title" class="case-title">Banking Application</h3>
+              <p class="case-desc">A banking backend that supports core banking operations through REST APIs and a relational database.</p>
+
+              <dl class="case-facts">
+                <div>
+                  <dt class="mono">Problem</dt>
+                  <dd>Customers need to move money, take loans and open fixed deposits, and every operation has to be recorded and reported back to them.</dd>
+                </div>
+                <div>
+                  <dt class="mono">What it does</dt>
+                  <dd>
+                    <ul class="list list-tight">
+                      <li>Money transfers and self-transfers</li>
+                      <li>Loans and fixed deposits</li>
+                      <li>Transaction records</li>
+                      <li>Email notifications</li>
+                      <li>API behaviour tested with Postman</li>
+                    </ul>
+                  </dd>
+                </div>
+                <!-- TODO-challenges: add your real challenges & solutions, e.g.
+                <div>
+                  <dt class="mono">Challenges &amp; solutions</dt>
+                  <dd><ul class="list list-tight"><li><strong>Challenge:</strong> … <br><strong>Solution:</strong> …</li></ul></dd>
+                </div> -->
+              </dl>
+
+              <ul class="tags" aria-label="Technologies">
+                <li>Java</li><li>Spring Boot</li><li>MySQL</li><li>REST APIs</li><li>Postman</li>
+              </ul>
+
+              <!-- TODO-project-links: add when real URLs exist
+              <div class="case-links">
+                <a class="link-arrow" href="https://github.com/yash842004/REPO" target="_blank" rel="noopener noreferrer">Source code <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+                <a class="link-arrow" href="https://LIVE-DEMO-URL" target="_blank" rel="noopener noreferrer">Live demo <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+              </div> -->
+            </div>
+          </article>
+
+          <article class="case case-reverse reveal" style="--c:#9565FF; --c-soft:rgba(149,101,255,.14)" aria-labelledby="p2-title">
+            <div class="case-visual">
+              <span class="case-num mono" aria-hidden="true">02</span>
+              <p class="case-visual-label mono">Architecture overview</p>
+              <ol class="arch" aria-label="Loan Screening Application architecture">
+                <li class="arch-node"><span class="mono">Angular frontend</span><small>application processing UI</small></li>
+                <li class="arch-node arch-hl"><span class="mono">REST APIs</span><small>JSON over HTTP</small></li>
+                <li class="arch-node"><span class="mono">Spring Boot backend</span><small>Java · screening workflow</small></li>
+                <li class="arch-node"><span class="mono">MySQL</span><small>application data</small></li>
+              </ol>
+              <p class="arch-side mono"><span aria-hidden="true">↳</span> email notifications</p>
+            </div>
+
+            <div class="case-body">
+              <p class="case-type mono">Full-stack</p>
+              <h3 id="p2-title" class="case-title">Loan Screening Application</h3>
+              <p class="case-desc">A full-stack application for managing loan screening workflows, from the user interface down to the database.</p>
+
+              <dl class="case-facts">
+                <div>
+                  <dt class="mono">Problem</dt>
+                  <dd>Loan applications have to be captured, screened and stored in one place, and applicants need to be notified as their application moves through the workflow.</dd>
+                </div>
+                <div>
+                  <dt class="mono">What it does</dt>
+                  <dd>
+                    <ul class="list list-tight">
+                      <li>Angular frontend for processing applications</li>
+                      <li>Spring Boot backend exposing REST APIs</li>
+                      <li>MySQL persistence for application data</li>
+                      <li>Email notifications in the workflow</li>
+                    </ul>
+                  </dd>
+                </div>
+                <!-- TODO-challenges: add your real challenges & solutions here -->
+              </dl>
+
+              <ul class="tags" aria-label="Technologies">
+                <li>Angular</li><li>Java</li><li>Spring Boot</li><li>REST APIs</li><li>MySQL</li>
+              </ul>
+              <!-- TODO-project-links: see template in project 01 -->
+            </div>
+          </article>
+        </div>
+
+        <p class="more-work reveal">
+          <a class="link-arrow" href="https://github.com/yash842004" target="_blank" rel="noopener noreferrer">More on GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= EXPERTISE ================= -->
+    <!-- CONFIG: data-icon = Devicon path (devicon.dev). data-level = pro | working | exposure. -->
+    <section class="section section-alt" id="expertise" aria-labelledby="expertise-title">
+      <div class="container">
+        <header class="section-head section-head-split">
+          <div>
+            <p class="kicker mono reveal">04 / Expertise</p>
+            <h2 id="expertise-title" class="section-title reveal">Technical expertise</h2>
+          </div>
+          <ul class="legend reveal" aria-label="Experience levels">
+            <li><span class="lvl lvl-pro" aria-hidden="true"></span>Professional: used in my current role</li>
+            <li><span class="lvl lvl-working" aria-hidden="true"></span>Working knowledge</li>
+            <li><span class="lvl lvl-exposure" aria-hidden="true"></span>Exposure</li>
+          </ul>
+        </header>
+
+        <div class="skill-cats">
+          <section class="skill-cat reveal" aria-labelledby="sk-backend">
+            <h3 id="sk-backend" class="skill-cat-title"><span class="mono">01</span> Backend Engineering</h3>
+            <ul class="tech-grid">
+              <li class="tech" data-icon="java/java-original" data-level="pro"><b>Java 17</b><small>Core language for services</small></li>
+              <li class="tech" data-icon="spring/spring-original" data-level="pro"><b>Spring Boot</b><small>Services &amp; REST APIs</small></li>
+              <li class="tech" data-level="pro"><b>REST APIs</b><small>Design &amp; implementation</small></li>
+              <li class="tech" data-level="pro"><b>JPA</b><small>Entities &amp; persistence</small></li>
+              <li class="tech" data-icon="hibernate/hibernate-original" data-invert data-level="working"><b>Hibernate</b><small>ORM</small></li>
+              <li class="tech" data-icon="gradle/gradle-original" data-invert data-level="working"><b>Gradle</b><small>Builds &amp; dependencies</small></li>
+              <li class="tech" data-level="working"><b>Java Collections</b><small>Data structures</small></li>
+              <li class="tech" data-level="pro"><b>Multi-Tenant Architecture</b><small>Tenant isolation</small></li>
+              <li class="tech" data-icon="python/python-original" data-level="working"><b>Python</b><small>Scripting</small></li>
+            </ul>
+          </section>
+
+          <section class="skill-cat reveal" aria-labelledby="sk-frontend">
+            <h3 id="sk-frontend" class="skill-cat-title"><span class="mono">02</span> Frontend Engineering</h3>
+            <ul class="tech-grid">
+              <li class="tech" data-icon="angular/angular-original" data-level="working"><b>Angular</b><small>SPA frontends</small></li>
+              <li class="tech" data-level="working"><b>PrimeNG</b><small>Angular UI components</small></li>
+              <li class="tech" data-icon="javascript/javascript-original" data-level="working"><b>JavaScript</b><small>Client-side logic</small></li>
+              <li class="tech" data-icon="html5/html5-original" data-level="working"><b>HTML</b><small>Semantic markup</small></li>
+              <li class="tech" data-icon="css3/css3-original" data-level="working"><b>CSS</b><small>Layout &amp; styling</small></li>
+              <li class="tech" data-icon="react/react-original" data-level="exposure"><b>React</b><small>Project exposure</small></li>
+            </ul>
+          </section>
+
+          <section class="skill-cat reveal" aria-labelledby="sk-db">
+            <h3 id="sk-db" class="skill-cat-title"><span class="mono">03</span> Databases</h3>
+            <ul class="tech-grid">
+              <li class="tech" data-level="pro"><b>SQL</b><small>Queries &amp; workflow data</small></li>
+              <li class="tech" data-icon="postgresql/postgresql-original" data-level="working"><b>PostgreSQL</b><small>Relational DB</small></li>
+              <li class="tech" data-icon="mysql/mysql-original" data-invert data-level="working"><b>MySQL</b><small>Used in both projects</small></li>
+              <li class="tech" data-icon="microsoftsqlserver/microsoftsqlserver-original" data-level="working"><b>SQL Server</b><small>Microsoft RDBMS</small></li>
+              <li class="tech" data-level="pro"><b>H2</b><small>In-memory DB for tests</small></li>
+              <li class="tech" data-icon="redis/redis-original" data-level="working"><b>Redis</b><small>Caching</small></li>
+            </ul>
+          </section>
+
+          <section class="skill-cat reveal" aria-labelledby="sk-cloud">
+            <h3 id="sk-cloud" class="skill-cat-title"><span class="mono">04</span> Cloud &amp; Infrastructure</h3>
+            <ul class="tech-grid">
+              <li class="tech" data-icon="azure/azure-original" data-level="exposure"><b>Microsoft Azure</b><small>Cloud platform</small></li>
+              <li class="tech" data-level="exposure"><b>Azure Blob Storage</b><small>Tenant-specific storage</small></li>
+              <li class="tech" data-level="exposure"><b>Azure Managed Identity</b><small>Secretless access</small></li>
+              <li class="tech" data-icon="kubernetes/kubernetes-original" data-level="exposure"><b>Kubernetes / AKS</b><small>Operational troubleshooting</small></li>
+            </ul>
+          </section>
+
+          <section class="skill-cat reveal" aria-labelledby="sk-sec">
+            <h3 id="sk-sec" class="skill-cat-title"><span class="mono">05</span> Security &amp; Integration</h3>
+            <ul class="tech-grid">
+              <li class="tech" data-level="pro"><b>Token-based Auth</b><small>Lifecycle, expiry, refresh</small></li>
+              <li class="tech" data-level="pro"><b>REST Integrations</b><small>External banking services</small></li>
+              <li class="tech" data-level="pro"><b>SFTP</b><small>Secure file transfer</small></li>
+              <li class="tech" data-level="pro"><b>SSL/TLS</b><small>Certificates &amp; handshakes</small></li>
+              <li class="tech" data-level="pro"><b>mTLS</b><small>Mutual authentication</small></li>
+              <li class="tech" data-icon="apachekafka/apachekafka-original" data-invert data-level="working"><b>Apache Kafka</b><small>Messaging</small></li>
+            </ul>
+          </section>
+
+          <section class="skill-cat reveal" aria-labelledby="sk-tools">
+            <h3 id="sk-tools" class="skill-cat-title"><span class="mono">06</span> Testing &amp; Development Tools</h3>
+            <ul class="tech-grid">
+              <li class="tech" data-icon="junit/junit-original" data-level="pro"><b>JUnit</b><small>Unit &amp; integration tests</small></li>
+              <li class="tech" data-level="pro"><b>Mockito</b><small>Mocking dependencies</small></li>
+              <li class="tech" data-icon="postman/postman-original" data-level="working"><b>Postman</b><small>API testing</small></li>
+              <li class="tech" data-icon="git/git-original" data-level="working"><b>Git</b><small>Version control</small></li>
+              <li class="tech" data-icon="github/github-original" data-invert data-level="working"><b>GitHub</b><small>Code hosting</small></li>
+              <li class="tech" data-icon="intellij/intellij-original" data-level="working"><b>IntelliJ IDEA</b><small>Primary IDE</small></li>
+              <li class="tech" data-level="pro"><b>kubectl</b><small>Pods &amp; logs</small></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ENGINEERING APPROACH ================= -->
+    <section class="section approach" id="approach" aria-labelledby="approach-title">
+      <div class="container approach-grid">
+        <header class="approach-head">
+          <p class="kicker mono reveal">05 / Approach</p>
+          <h2 id="approach-title" class="section-title reveal">How I engineer software</h2>
+          <p class="section-intro reveal">These are the principles I work by. In regulated banking workflows, small decisions add up to systems that are either easy or painful to run.</p>
+        </header>
+
+        <ol class="principles">
+          <li class="principle reveal"><span class="p-num mono">01</span><div><h3>Clean code</h3><p>Readable names, small focused methods and no clever tricks. Code is read far more often than it is written.</p></div></li>
+          <li class="principle reveal"><span class="p-num mono">02</span><div><h3>Separation of concerns</h3><p>Controllers handle HTTP, services hold business rules and repositories handle persistence. Each layer has one job.</p></div></li>
+          <li class="principle reveal"><span class="p-num mono">03</span><div><h3>Maintainable architecture</h3><p>Configuration over hard-coding, and endpoints and credentials kept out of code, so environments and tenants can change without a redeploy.</p></div></li>
+          <li class="principle reveal"><span class="p-num mono">04</span><div><h3>API design</h3><p>Predictable resources, consistent status codes and meaningful error bodies, so client integrations stay simple.</p></div></li>
+          <li class="principle reveal"><span class="p-num mono">05</span><div><h3>Database optimization</h3><p>Model entities around real queries, fetch only what's needed and keep an eye on the SQL that JPA generates.</p></div></li>
+          <li class="principle reveal"><span class="p-num mono">06</span><div><h3>Secure integrations</h3><p>Tokens with explicit lifecycles, TLS and mTLS done properly, and managed identities instead of stored secrets.</p></div></li>
+          <li class="principle reveal"><span class="p-num mono">07</span><div><h3>Error handling</h3><p>Fail loudly and clearly. Handle expiry, retries and partial failures on purpose instead of hoping they won't happen.</p></div></li>
+          <li class="principle reveal"><span class="p-num mono">08</span><div><h3>Testing</h3><p>Unit tests with JUnit and Mockito, and H2 for fast, isolated persistence tests that document expected behaviour.</p></div></li>
+          <li class="principle reveal"><span class="p-num mono">09</span><div><h3>Production debugging</h3><p>Pod logs, kubectl and reproducible steps. Find the root cause, not just the symptom, especially with multiple pods and tenants.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section class="section section-alt section-tight" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker mono reveal">06 / Education</p>
+          <h2 id="education-title" class="section-title section-title-sm reveal">Education &amp; certification</h2>
+        </header>
+
+        <ul class="edu-list">
+          <li class="edu reveal">
+            <span class="edu-ic" aria-hidden="true"><svg class="icon"><use href="#i-cap"/></svg></span>
+            <div class="edu-main">
+              <h3>B.Tech in Software Engineering</h3>
+              <p>Marwadi University, Rajkot</p>
+            </div>
+            <p class="edu-side mono"><time datetime="2022">2022</time> – <time datetime="2026">2026</time><br><span>CGPA 6.88 / 10</span></p>
+          </li>
+          <li class="edu reveal">
+            <span class="edu-ic" aria-hidden="true"><svg class="icon"><use href="#i-award"/></svg></span>
+            <div class="edu-main">
+              <h3>Python Course Certification</h3>
+              <p>Coursera</p>
+            </div>
+            <p class="edu-side mono">Certification</p>
+          </li>
+          <li class="edu reveal">
+            <span class="edu-ic" aria-hidden="true"><svg class="icon"><use href="#i-globe"/></svg></span>
+            <div class="edu-main">
+              <h3>Languages</h3>
+              <p>English · Hindi · Gujarati</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="kicker mono reveal">07 / Contact</p>
+          <h2 id="contact-title" class="contact-title reveal">Have an interesting engineering <span class="grad">challenge?</span></h2>
+          <p class="section-intro reveal">Let's connect and discuss software, engineering, and opportunities to build meaningful products.</p>
+
+          <ul class="contact-links reveal">
+            <li><a href="mailto:yashbhimani842004@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span><small class="mono">Email</small>yashbhimani842004@gmail.com</span></a></li>
+            <li><a href="https://www.linkedin.com/in/yashbhimani-2bb9aa250" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg><span><small class="mono">LinkedIn</small>in/yashbhimani-2bb9aa250</span></a></li>
+            <li><a href="https://github.com/yash842004" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span><small class="mono">GitHub</small>github.com/yash842004</span></a></li>
+            <li><a href="assets/resume.pdf" download="Yash_Bhimani_Resume.pdf"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg><span><small class="mono">Resume</small>Download PDF</span></a></li>
+          </ul>
+        </div>
+
+        <!-- CONFIG: data-endpoint = your Formspree URL (https://formspree.io/f/XXXX). Leave empty to use the mailto fallback. -->
+        <form class="contact-form reveal" data-endpoint="" data-mailto="yashbhimani842004@gmail.com" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="80" aria-describedby="cf-name-err">
+              <p class="field-error" id="cf-name-err"></p>
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="120" aria-describedby="cf-email-err">
+              <p class="field-error" id="cf-email-err"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cf-subject">Subject</label>
+            <input id="cf-subject" name="subject" type="text" required maxlength="120" aria-describedby="cf-subject-err">
+            <p class="field-error" id="cf-subject-err"></p>
+          </div>
+          <div class="field">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" required maxlength="3000" aria-describedby="cf-message-err"></textarea>
+            <p class="field-error" id="cf-message-err"></p>
+          </div>
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn btn-primary btn-block" type="submit">
+            <span class="btn-text">Send message</span> <svg class="icon arrow" aria-hidden="true"><use href="#i-send"/></svg>
+          </button>
+          <p class="form-note mono" data-form-note>Opens your email app with the message filled in.</p>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-line" aria-hidden="true"></div>
+    <div class="container footer-inner">
+      <a href="#home" class="logo" aria-label="Yash Bhimani, home"><span class="logo-mark" aria-hidden="true">YB</span></a>
+      <p class="footer-copy">© <span data-year>2026</span> Yash Bhimani. Designed &amp; built by hand.</p>
+      <ul class="footer-social" aria-label="Profiles">
+        <li><a class="icon-btn" href="https://github.com/yash842004" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in new tab)"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+        <li><a class="icon-btn" href="https://www.linkedin.com/in/yashbhimani-2bb9aa250" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in new tab)"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+        <li><a class="icon-btn" href="mailto:yashbhimani842004@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+      </ul>
+      <a href="#home" class="back-top" aria-label="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

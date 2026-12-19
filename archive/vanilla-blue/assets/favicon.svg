@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#3978FF"/><stop offset="1" stop-color="#9565FF"/></linearGradient></defs>
+  <rect width="64" height="64" rx="14" fill="#090D18"/>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="none" stroke="#202B40" stroke-width="2"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#E8EDF7">YB</text>
+  <rect x="16" y="49" width="32" height="3" rx="1.5" fill="url(#g)"/>
+</svg>
