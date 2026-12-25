@@ -1,17 +1,20 @@
 import { profile } from '../../data/profile';
 
-export function Logo({ withName = true }: { withName?: boolean }) {
+export function Logo({ withName = true, light = false }: { withName?: boolean; light?: boolean }) {
   return (
     <span className="inline-flex items-center gap-3">
       <span
         aria-hidden="true"
-        className="relative grid h-9 w-9 place-items-center overflow-hidden rounded-[9px] border border-[#3A3A40] bg-card font-display text-[0.95rem] font-bold text-fg"
+        className={`grid h-10 w-10 place-items-center rounded-[10px] rounded-bl-none text-[1rem] font-extrabold ${
+          light ? 'bg-white text-ink' : 'bg-ink text-white'
+        }`}
       >
         {profile.initials}
-        <span className="absolute inset-x-0 bottom-0 h-[2px] bg-accent" />
       </span>
       {withName && (
-        <span className="font-display text-[1.05rem] font-semibold tracking-tight text-fg">{profile.name}</span>
+        <span className={`text-[1.125rem] font-bold tracking-[-0.02em] ${light ? 'text-white' : 'text-ink'}`}>
+          {profile.name}
+        </span>
       )}
     </span>
   );

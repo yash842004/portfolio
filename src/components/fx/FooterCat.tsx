@@ -85,8 +85,8 @@ export default function FooterCat() {
         {/* head + ears */}
         <motion.path
           d="M2 48 L2 20 L12 2 L24 16 L48 16 L60 2 L70 20 L70 48"
-          fill="#0B0B0D"
-          stroke="#3A3A40"
+          fill="#0A1A33"
+          stroke="#2F4F82"
           strokeWidth="1.4"
           strokeLinejoin="round"
           animate={purr && motionOK ? { rotate: [0, -2, 2, -1, 0] } : { rotate: 0 }}
@@ -100,12 +100,12 @@ export default function FooterCat() {
         {[24, 48].map((cx) => (
           <g key={cx} style={{ transform: `scaleY(${blink ? 0.1 : purr ? 0.35 : 1})`, transformOrigin: `${cx}px 32px`, transition: 'transform 120ms' }}>
             <ellipse cx={cx} cy={32} rx="6.5" ry="6" fill="#E63946" opacity="0.92" />
-            <ellipse cx={cx + look.x} cy={32 + look.y} rx="1.6" ry="4.4" fill="#0B0B0D" />
+            <ellipse cx={cx + look.x} cy={32 + look.y} rx="1.6" ry="4.4" fill="#0A1A33" />
           </g>
         ))}
         {/* nose + whiskers */}
         <path d="M34 40 L38 40 L36 42.5 Z" fill="#E63946" />
-        <path d="M14 40 L-6 38 M14 43 L-6 45 M58 40 L78 38 M58 43 L78 45" stroke="#3A3A40" strokeWidth="1" strokeLinecap="round" />
+        <path d="M14 40 L-6 38 M14 43 L-6 45 M58 40 L78 38 M58 43 L78 45" stroke="#2F4F82" strokeWidth="1" strokeLinecap="round" />
       </motion.svg>
     </div>
   );

@@ -5,32 +5,27 @@ import About from './components/About';
 import Skills from './components/Skills';
 import Experience from './components/Experience';
 import Projects from './components/Projects';
-import EngineeringApproach from './components/EngineeringApproach';
-import BeyondCode from './components/BeyondCode';
-import Education from './components/Education';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
+/** Section order follows the Figma template: hero, skills, experience, about, projects, contact. */
 export default function App() {
   return (
     // reducedMotion="user": transform animations are disabled for visitors who prefer reduced motion
     <MotionConfig reducedMotion="user">
       <a
         href="#main"
-        className="fixed left-4 -top-24 z-[100] rounded-md bg-accent-strong px-4 py-3 font-semibold text-white focus:top-4"
+        className="fixed left-4 -top-24 z-[100] rounded-[4px] bg-ink px-4 py-3 font-semibold text-white focus:top-4"
       >
         Skip to content
       </a>
       <Navbar />
       <main id="main" tabIndex={-1}>
         <Hero />
-        <About />
         <Skills />
         <Experience />
+        <About />
         <Projects />
-        <EngineeringApproach />
-        <BeyondCode />
-        <Education />
         <Contact />
       </main>
       <Footer />

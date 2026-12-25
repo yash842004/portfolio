@@ -1,66 +1,35 @@
 import { useCallback, useRef, useState } from 'react';
-import { motion } from 'framer-motion';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, SquareArrowOutUpRight } from 'lucide-react';
 import { projects } from '../data/projects';
 import type { Project } from '../data/types';
-import { SectionHeading } from './ui/SectionHeading';
-import { EASE } from './ui/Reveal';
-import { GithubIcon } from './ui/BrandIcons';
 import ProjectDetails from './ProjectDetails';
+import { Reveal } from './ui/Reveal';
 
-function ProjectCard({ project, index, onOpen }: { project: Project; index: number; onOpen: (btn: HTMLButtonElement) => void }) {
+/** Stand-in for a screenshot: the project's request flow, drawn as a small diagram. */
+function ProjectVisual({ project }: { project: Project }) {
   return (
-    <motion.article
-      initial={{ opacity: 0, y: 32 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '0px 0px -10% 0px' }}
-      transition={{ duration: 0.8, ease: EASE, delay: index * 0.08 }}
-      className="group relative flex flex-col overflow-hidden rounded-2xl border border-line bg-card transition-[border-color,box-shadow,transform] duration-500 hover:border-accent/50 hover:shadow-[0_30px_80px_-40px_rgba(230,57,70,0.45)] motion-safe:hover:-translate-y-1"
-      aria-labelledby={`pc-${project.slug}`}
-    >
-      {/* Visual header: number + architecture strip (no fake screenshots) */}
-      <div className="relative overflow-hidden border-b border-line bg-base-2 px-6 pb-6 pt-7">
-        <div aria-hidden="true" className="tech-grid absolute inset-0 opacity-70" />
-        <div aria-hidden="true" className="red-glow absolute -right-24 -top-24 h-64 w-64 opacity-0 transition-opacity duration-700 group-hover:opacity-100" />
-        <div className="relative flex items-start justify-between">
-          <span className="text-xs text-muted">{project.category}</span>
-        </div>
-        <ol aria-label="Architecture" className="relative mt-6 flex flex-wrap items-center gap-x-1.5 gap-y-2 font-mono text-[0.68rem] text-muted">
-          {project.architecture.map((node, i) => (
-            <li key={node.label} className="flex items-center gap-1.5">
-              <span className="rounded border border-line bg-base/80 px-2 py-1 transition-colors duration-300 group-hover:border-[#3A3A40]">
-                {node.label}
-              </span>
-              {i < project.architecture.length - 1 && <span aria-hidden="true" className="text-accent">→</span>}
-            </li>
-          ))}
-        </ol>
+    <div className="relative overflow-hidden rounded-[12px] bg-white p-6 text-ink sm:p-8">
+      <div aria-hidden="true" className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-soft" />
+      <div className="relative flex items-center justify-between">
+        <span className="rounded-[4px] bg-ink px-2.5 py-1 text-xs font-semibold uppercase tracking-[0.08em] text-white">
+          {project.category}
+        </span>
+        <span className="text-xs font-semibold text-body">Request flow</span>
       </div>
-
-      <div className="flex flex-1 flex-col p-6 md:p-7">
-        <h3 id={`pc-${project.slug}`} className="font-serif text-[1.75rem] font-medium tracking-normal">{project.title}</h3>
-        <p className="mt-3 text-[0.95rem] text-muted">{project.summary}</p>
-        <ul aria-label="Technologies" className="mt-6 flex flex-wrap gap-2">
-          {project.technologies.map((t) => <li key={t} className="tag">{t}</li>)}
-        </ul>
-        <div className="mt-auto flex flex-wrap items-center gap-x-6 gap-y-2 pt-8">
-          <button
-            type="button"
-            onClick={(e) => onOpen(e.currentTarget)}
-            className="group/btn inline-flex min-h-11 items-center gap-2 font-semibold text-fg"
-            aria-haspopup="dialog"
-          >
-            <span className="link-u">Read more</span>
-            <ArrowUpRight size={18} aria-hidden="true" className="text-accent transition-transform duration-300 group-hover/btn:-translate-y-0.5 group-hover/btn:translate-x-0.5" />
-          </button>
-          {project.links?.github && (
-            <a href={project.links.github} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 text-sm text-muted hover:text-fg">
-              <GithubIcon size={16} /> Source<span className="sr-only"> (opens in new tab)</span>
-            </a>
-          )}
-        </div>
-      </div>
-    </motion.article>
+      <ol className="relative mx-auto mt-6 max-w-[320px] space-y-0" aria-label={`${project.title} request flow`}>
+        {project.architecture.map((node, i) => (
+          <li key={node.label}>
+            <div className="rounded-[6px] border-2 border-ink bg-white px-4 py-2.5 text-center">
+              <p className="text-sm font-bold leading-tight">{node.label}</p>
+              {node.detail && <p className="mt-0.5 text-xs text-body">{node.detail}</p>}
+            </div>
+            {i < project.architecture.length - 1 && (
+              <ArrowDown size={16} className="mx-auto my-1 text-ink" aria-hidden="true" />
+            )}
+          </li>
+        ))}
+      </ol>
+    </div>
   );
 }
 
@@ -74,39 +43,57 @@ export default function Projects() {
   }, []);
 
   return (
-    <section id="projects" aria-labelledby="projects-title" className="relative border-y border-line/70 bg-base-2 py-24 md:py-36">
+    <section id="projects" aria-labelledby="projects-title" className="section bg-ink text-white">
       <div className="shell">
-        <SectionHeading
-          id="projects-title"
-          title="Projects"
-          intro="A few things I've built, mostly backend. Click one for the details: what it does, how it's put together."
-        />
-        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-          {projects.map((p, i) => (
-            <ProjectCard
-              key={p.slug}
-              project={p}
-              index={i}
-              onOpen={(btn) => {
-                returnFocus.current = btn;
-                setOpenSlug(p.slug);
-              }}
-            />
-          ))}
+        <Reveal>
+          <h2 id="projects-title" className="h-section">
+            My <b>Projects</b>
+          </h2>
+        </Reveal>
+
+        <div className="mx-auto mt-10 grid max-w-[1216px] gap-16 md:mt-16 lg:gap-24">
+          {projects.map((p, i) => {
+            const flip = i % 2 === 1;
+            const link = p.links?.github || p.links?.demo;
+            return (
+              <Reveal key={p.slug}>
+                <article className="grid items-center gap-8 lg:grid-cols-2 lg:gap-10">
+                  <div className={`w-full lg:max-w-[530px] ${flip ? 'lg:order-2 lg:justify-self-end' : ''}`}>
+                    <ProjectVisual project={p} />
+                  </div>
+                  <div className={flip ? 'lg:order-1' : ''}>
+                    <p className="text-[2.5rem] font-extrabold leading-none sm:text-5xl">{String(i + 1).padStart(2, '0')}</p>
+                    <h3 className="mt-6 text-2xl font-bold sm:mt-7 sm:text-[2rem] sm:leading-[1.25]">{p.title}</h3>
+                    <p className="mt-5 max-w-[36rem] text-base leading-[1.65] text-muted sm:mt-7">{p.summary}</p>
+                    <ul className="mt-5 flex flex-wrap gap-2" aria-label="Technologies">
+                      {p.technologies.map((t) => <li key={t} className="tag">{t}</li>)}
+                    </ul>
+                    <div className="mt-6 flex flex-wrap items-center gap-5 sm:mt-7">
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          returnFocus.current = e.currentTarget;
+                          setOpenSlug(p.slug);
+                        }}
+                        className="inline-flex min-h-11 items-center gap-2 font-semibold text-white underline-offset-4 hover:underline"
+                      >
+                        Read more <SquareArrowOutUpRight size={18} aria-hidden="true" />
+                      </button>
+                      {link && (
+                        <a href={link} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-1 font-semibold text-accent">
+                          Source <ArrowUpRight size={18} aria-hidden="true" />
+                        </a>
+                      )}
+                    </div>
+                  </div>
+                </article>
+              </Reveal>
+            );
+          })}
         </div>
-        <p className="mt-12 text-center">
-          <a href="https://github.com/yash842004" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 font-semibold">
-            <span className="link-u">More on GitHub</span>
-            <ArrowUpRight size={18} className="text-accent" aria-hidden="true" />
-            <span className="sr-only"> (opens in new tab)</span>
-          </a>
-        </p>
       </div>
 
-      <ProjectDetails
-        project={current}
-        onClose={close}
-      />
+      <ProjectDetails project={current} onClose={close} />
     </section>
   );
 }

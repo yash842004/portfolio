@@ -99,7 +99,7 @@ export default function ProjectDetails({ project, onClose }: Props) {
                       <span aria-hidden="true" className={`absolute left-[5px] top-0 w-px bg-line ${i === project.architecture.length - 1 ? 'h-4' : 'h-full'}`} />
                       <span aria-hidden="true" className={`absolute left-0 top-3 h-[11px] w-[11px] rounded-full border-2 ${i === 0 ? 'border-accent bg-accent' : 'border-accent bg-card'}`} />
                       <div className="pb-4">
-                        <div className="inline-flex flex-col rounded-lg border border-line bg-base-2 px-4 py-2.5">
+                        <div className="inline-flex flex-col rounded-lg border border-line bg-deep-2 px-4 py-2.5">
                           <span className="font-mono text-sm text-fg">{node.label}</span>
                           {node.detail && <span className="text-xs text-muted">{node.detail}</span>}
                         </div>
@@ -131,7 +131,7 @@ export default function ProjectDetails({ project, onClose }: Props) {
                 <Block title="What was hard">
                   <ul className="space-y-5">
                     {project.challenges.map((c) => (
-                      <li key={c.challenge} className="rounded-lg border border-line bg-base-2 p-4">
+                      <li key={c.challenge} className="rounded-lg border border-line bg-deep-2 p-4">
                         <p className="font-medium text-fg">{c.challenge}</p>
                         <p className="mt-2 text-muted"><span className="text-accent">→ </span>{c.solution}</p>
                       </li>

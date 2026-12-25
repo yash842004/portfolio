@@ -44,7 +44,7 @@ function Facets({ palette, seam }: { palette: string[]; seam: string }) {
       {FACETS.map((f, i) => (
         <polygon key={i} points={f.p} fill={palette[f.s]} stroke={seam} strokeWidth={0.6} strokeLinejoin="round" />
       ))}
-      <polygon points="94,160 106,160 100,170" fill="#0B0B0D" />
+      <polygon points="94,160 106,160 100,170" fill="#0A1A33" />
     </>
   );
 }
@@ -100,7 +100,7 @@ export default function HeroFox({ className = '' }: { className?: string }) {
       {[78, 122].map((cx) => (
         <g key={cx} style={{ transform: `scaleY(${blink ? 0.08 : 1})`, transformOrigin: `${cx}px 108px`, transition: 'transform 110ms' }}>
           <path d={`M${cx - 11} 108 Q${cx} 99 ${cx + 11} 108 Q${cx} 115 ${cx - 11} 108 Z`} fill="#F2F2F2" />
-          <circle cx={cx + look.x} cy={107.5 + look.y} r={4} fill="#0B0B0D" />
+          <circle cx={cx + look.x} cy={107.5 + look.y} r={4} fill="#0A1A33" />
           <circle cx={cx + look.x + 1.4} cy={106 + look.y} r={1.1} fill="#fff" />
         </g>
       ))}
@@ -117,7 +117,7 @@ export default function HeroFox({ className = '' }: { className?: string }) {
       {/* soft ground shadow */}
       <div className="absolute inset-x-[18%] bottom-[2%] h-[8%] rounded-[50%] bg-black/70 blur-2xl" />
       <svg viewBox="0 0 200 190" className="relative h-full w-full drop-shadow-[0_30px_60px_rgba(0,0,0,0.65)]">
-        <Facets palette={GREYS} seam="#0B0B0D" />
+        <Facets palette={GREYS} seam="#0A1A33" />
       </svg>
       {/* red layer, revealed around the pointer */}
       <svg
