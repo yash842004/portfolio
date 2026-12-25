@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { profile } from '../data/profile';
+import { gmailComposeUrl, profile } from '../data/profile';
 import { socialLinks } from '../data/socialLinks';
 import { SocialIcon } from './ui/BrandIcons';
 import { Reveal } from './ui/Reveal';
@@ -43,10 +43,10 @@ export default function Contact() {
     }
 
     if (!endpoint) {
-      // mailto fallback: opens the visitor's email app with everything filled in
+      // No form service: open Gmail's compose window in a new tab with everything filled in
       const body = `${values.message.trim()}\n\n— ${values.name.trim()} (${values.email.trim()})`;
-      window.location.href = `mailto:${profile.email}?subject=${encodeURIComponent(values.subject.trim())}&body=${encodeURIComponent(body)}`;
-      setStatus({ kind: 'success', message: 'Your email app should open with the message ready to send.' });
+      window.open(gmailComposeUrl(values.subject.trim(), body), '_blank', 'noopener');
+      setStatus({ kind: 'success', message: 'Gmail should open in a new tab with the message ready to send.' });
       return;
     }
 
@@ -55,9 +55,26 @@ export default function Contact() {
       const res = await fetch(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(values),
+        body: JSON.stringify({
+          name: values.name.trim(),
+          email: values.email.trim(),
+          subject: values.subject.trim(),
+          message: values.message.trim(),
+          // FormSubmit options: email subject, reply goes to the visitor, tidy table layout
+          _subject: `Portfolio message: ${values.subject.trim()}`,
+          _replyto: values.email.trim(),
+          _template: 'table',
+        }),
       });
-      if (!res.ok) throw new Error();
+      const data: { success?: string | boolean; message?: string } = await res.json().catch(() => ({}));
+      if (!res.ok || String(data.success) !== 'true') {
+        // Before the form is activated, FormSubmit answers with an explanation instead of sending
+        if (data.message && /activat/i.test(data.message)) {
+          setStatus({ kind: 'error', message: 'The form is waiting to be activated. Please try again later, or email me directly.' });
+          return;
+        }
+        throw new Error();
+      }
       setValues(EMPTY);
       setStatus({ kind: 'success', message: "Thanks! Your message has been sent. I'll get back to you soon." });
     } catch {
@@ -106,7 +123,7 @@ export default function Contact() {
             Email is the easiest way to reach me. I'm happy to talk about backend work, Java, something you're building,
             or anything you read here.
           </p>
-          <a href={`mailto:${profile.email}`} className="mt-8 block break-all text-xl font-semibold text-ink hover:underline sm:text-[1.75rem] sm:break-normal">
+          <a href={gmailComposeUrl()} target="_blank" rel="noopener noreferrer" className="mt-8 block break-all text-xl font-semibold text-ink hover:underline sm:text-[1.75rem] sm:break-normal">
             {profile.email}
           </a>
           <p className="mt-3 text-xl font-semibold text-ink sm:text-[1.75rem]">{profile.location}</p>
@@ -127,7 +144,8 @@ export default function Contact() {
                   <li key={s.kind}>
                     <a
                       href={s.href}
-                      {...(s.kind !== 'email' ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       aria-label={s.label}
                       className="sq"
                     >
@@ -137,8 +155,8 @@ export default function Contact() {
                 ))}
               </ul>
             </div>
-            <p role="status" aria-live="polite" className={`text-sm ${status.kind === 'error' ? 'text-[#C2410C]' : 'text-body'}`}>
-              {status.message ?? (endpoint ? '' : 'Sending opens your email app with everything filled in.')}
+            <p role="status" aria-live="polite" className={`text-sm ${status.kind === 'error' ? 'text-[#C2410C]' : status.kind === 'success' ? 'font-medium text-[#15803D]' : 'text-body'}`}>
+              {status.message ?? (endpoint ? '' : 'Sending opens Gmail with everything filled in.')}
             </p>
           </form>
         </Reveal>

@@ -56,7 +56,7 @@ export default function Hero() {
               <li key={s.kind}>
                 <a
                   href={s.href}
-                  target={s.kind === 'email' ? undefined : '_blank'}
+                  target="_blank"
                   rel="noreferrer"
                   aria-label={s.label}
                   className={`sq ${i === 0 ? 'is-filled' : ''}`}

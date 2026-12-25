@@ -36,10 +36,21 @@ export const profile = {
   resumeFile: 'resume.pdf',
   /**
    * CONFIG: contact form delivery.
-   * Leave empty to use the mailto fallback (opens the visitor's email app).
-   * Set to a Formspree endpoint such as "https://formspree.io/f/abcdwxyz" to send directly.
+   * FormSubmit (formsubmit.co) emails every "Get In Touch" message straight to the address below.
+   * The very first message triggers a one-time "Activate form" email from FormSubmit: click it once.
+   * After activating, you can swap the email in this URL for the random alias FormSubmit sends you,
+   * to keep the address out of the page source.
+   * Leave empty to fall back to opening Gmail in the visitor's browser.
    */
-  formEndpoint: '',
+  formEndpoint: 'https://formsubmit.co/ajax/yashbhimani842004@gmail.com',
 };
 
 export const resumeUrl = `${import.meta.env.BASE_URL}${profile.resumeFile}`;
+
+/** Opens Gmail's compose window in a new tab with my address in "To" (plus optional subject and body). */
+export function gmailComposeUrl(subject = '', body = '') {
+  const params = new URLSearchParams({ view: 'cm', fs: '1', to: profile.email });
+  if (subject) params.set('su', subject);
+  if (body) params.set('body', body);
+  return `https://mail.google.com/mail/?${params.toString()}`;
+}
