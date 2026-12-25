@@ -4,7 +4,7 @@ export const profile = {
   initials: 'YB',
   title: 'Associate Software Engineer',
   company: 'TrackWizz',
-  location: 'Morbi, Gujarat',
+  location: 'Rajkot, Gujarat',
   email: 'yashbhimani842004@gmail.com',
 
   /** Hero copy: written in first person, keep it plain. */
@@ -15,7 +15,7 @@ export const profile = {
   /** The "Now" card in the hero. Update it every few months. */
   now: [
     { label: 'Work', value: 'Associate Software Engineer at TrackWizz, since June 2026' },
-    { label: 'Based in', value: 'Morbi, Gujarat' },
+    { label: 'Based in', value: 'Rajkot, Gujarat' },
     { label: 'Studied', value: 'B.Tech, Software Engineering, Marwadi University (2022–2026)' },
     { label: 'Day to day', value: 'Java 17, Spring Boot, SQL, a lot of logs' },
     { label: 'Off the clock', value: 'Poems, animals, the outdoors' },
@@ -28,7 +28,7 @@ export const profile = {
    */
   avatar: '',
   /** Short line bottom-left of the hero (shown in capitals). */
-  heroTagline: 'Java backend developer at TrackWizz, building KYC and banking integrations from Morbi, Gujarat.',
+  heroTagline: 'Java backend developer at TrackWizz, building KYC and banking integrations from Rajkot, Gujarat.',
   /** Handwritten line in the hero background. */
   heroScribble: 'Not everything can be expressed through code.',
 
